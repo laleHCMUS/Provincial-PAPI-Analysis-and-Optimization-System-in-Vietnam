@@ -1,0 +1,44 @@
+.tall-box {
+  width: 280px;
+  height: 250px;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 20px 50px; /* chỉ margin top/bottom */
+  margin-top: 50px;
+  margin-left: 350px;
+}
+
+.tall-header {
+  display: inline-block;   
+  background: #e53935;     
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 14px;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  position: absolute;      
+  top: 0;
+  left: 20px;              
+  transform: translateY(-50%); 
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  z-index: 2;
+}
+
+.tall-header .star {
+  margin-right: 6px;
+}
+
+.tall-content {
+  background: #b71c1c;   
+  color: #fff;
+  flex: 1;
+  padding: 10px 10px 10px 10px; 
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-y: auto;       
+  border-radius: 16px;
+}
